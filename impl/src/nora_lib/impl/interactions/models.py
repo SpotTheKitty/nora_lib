@@ -203,6 +203,8 @@ class EventType(Enum):
     WIDGET_REPORT_SECTION_TABLE_REACTION = "widget_report_section_table_reaction"
     WIDGET_PAPER_FINDER_PAPER_FEEDBACK = "widget_paper_finder_paper_feedback"
     WIDGET_PAPER_FINDER_PAPER_REACTION = "widget_paper_finder_paper_reaction"
+    WIDGET_THEORIZER_HYPOTHESIS_FEEDBACK = "widget_theorizer_hypothesis_feedback"
+    WIDGET_THEORIZER_HYPOTHESIS_REACTION = "widget_theorizer_hypothesis_reaction"
 
     # Task events
     TASK = "task"
