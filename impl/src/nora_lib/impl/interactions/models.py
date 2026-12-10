@@ -205,6 +205,11 @@ class EventType(Enum):
     WIDGET_PAPER_FINDER_PAPER_REACTION = "widget_paper_finder_paper_reaction"
     WIDGET_THEORIZER_HYPOTHESIS_FEEDBACK = "widget_theorizer_hypothesis_feedback"
     WIDGET_THEORIZER_HYPOTHESIS_REACTION = "widget_theorizer_hypothesis_reaction"
+    WIDGET_THEORIZER_THEORY_FEEDBACK = "widget_theorizer_theory_feedback"
+    WIDGET_THEORIZER_THEORY_REACTION = "widget_theorizer_theory_reaction"
+    WIDGET_THEORIZER_MISSING_THEORY_FEEDBACK = (
+        "widget_theorizer_missing_theory_feedback"
+    )
 
     # Task events
     TASK = "task"
